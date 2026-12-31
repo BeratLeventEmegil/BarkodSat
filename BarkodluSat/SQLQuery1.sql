@@ -1,0 +1,1 @@
+DBCC CHECKIDENT ('Sabit', RESEED, 0);

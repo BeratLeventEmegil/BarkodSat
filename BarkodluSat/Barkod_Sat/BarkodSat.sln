@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BarkodSat", "BarkodSat\BarkodSat.csproj", "{4994FCF7-4D99-46F1-9F24-9D8F007C2401}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "BarkodluSatisSetup", "BarkodSat\BarkodluSatisSetup\BarkodluSatisSetup.vdproj", "{E30E3178-83F9-E47D-112E-42A19CEB30DA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4994FCF7-4D99-46F1-9F24-9D8F007C2401}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4994FCF7-4D99-46F1-9F24-9D8F007C2401}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4994FCF7-4D99-46F1-9F24-9D8F007C2401}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4994FCF7-4D99-46F1-9F24-9D8F007C2401}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E30E3178-83F9-E47D-112E-42A19CEB30DA}.Debug|Any CPU.ActiveCfg = Debug
+		{E30E3178-83F9-E47D-112E-42A19CEB30DA}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EC5D9151-EF43-4EB3-9761-9FFADED957A9}
+	EndGlobalSection
+EndGlobal

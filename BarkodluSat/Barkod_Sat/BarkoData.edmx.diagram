@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="b983cf18f87548dc856950dfbe0518f7" Name="Diagram1">
+        <EntityTypeShape EntityType="BarkodDataModel.Barkod" Width="1.5" PointX="4.25" PointY="0.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BarkodDataModel.HziliUrun" Width="1.5" PointX="4.25" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="BarkodDataModel.Islem" Width="1.5" PointX="8" PointY="3.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BarkodDataModel.IslemOzeti" Width="1.5" PointX="6.125" PointY="0.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BarkodDataModel.Kullanici" Width="1.5" PointX="11.625" PointY="0.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BarkodDataModel.Sabit" Width="1.5" PointX="7.875" PointY="0.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BarkodDataModel.Satis" Width="1.5" PointX="2.375" PointY="0.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BarkodDataModel.StokHareket" Width="1.5" PointX="4.125" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="BarkodDataModel.Terazi" Width="1.5" PointX="9.75" PointY="0.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BarkodDataModel.UrunGrup" Width="1.5" PointX="0.5" PointY="4.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BarkodDataModel.Urunler" Width="1.5" PointX="2.25" PointY="5.5" IsExpanded="true" />
+        <AssociationConnector Association="BarkodDataModel.FK_Satis_UrunGrup" ManuallyRouted="false" />
+        <AssociationConnector Association="BarkodDataModel.FK_StokHareket_UrunGrup" ManuallyRouted="false" />
+        <AssociationConnector Association="BarkodDataModel.FK_Urunler_UrunGrup" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
