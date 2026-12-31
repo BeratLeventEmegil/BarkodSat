@@ -1,0 +1,2 @@
+# BarkodSat
+Barkodlu Satış Porjesi
